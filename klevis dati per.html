@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modulo Dati Personali</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0e0c9e;
+      padding: 20px;
+    }
+
+    form {
+      background: #9e1d1d;
+      max-width: 350px;
+      margin: auto;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select, textarea, button {
+      width: 100%;
+      margin-top: 5px;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background: #007BFF;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center;">Modulo Dati Personali</h2>
+
+  <form action="processa_dati.php" method="post">
+    <label>Nome:</label>
+    <input type="text" name="nome" required>
+
+    <label>Cognome:</label>
+    <input type="text" name="cognome" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Telefono:</label>
+    <input type="tel" name="telefono" placeholder="Es: 3331234567">
+
+    <label>Data di nascita:</label>
+    <input type="date" name="data_nascita">
+
+    <button type="submit">Invia</button>
+  </form>
+
+</body>
+</html>
